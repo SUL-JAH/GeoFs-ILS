@@ -1,3 +1,11 @@
+// ==UserScript==
+// @name         GeoFS ILS & Terrain Radar
+// @namespace    http://tampermonkey.net
+// @version      1.0
+// @description  Adds an ILS display and Terrain Radar panel to GeoFS
+// @match        *://*about:sanitized*
+// @grant        none
+// ==/UserScript==
 
 //Terrain Radar
 let terrainPoints = [];
